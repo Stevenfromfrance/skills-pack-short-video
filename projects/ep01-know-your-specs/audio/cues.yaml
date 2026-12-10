@@ -1,0 +1,73 @@
+fps: 30
+# SFX files still status:missing in brand/sfx — cues ready; mix when wavs land
+cues:
+  - id: c-hook
+    sfx: whoosh-soft
+    start_frame: 6
+    gain_db: -8
+    reason: "open"
+  - id: c-hook-list
+    sfx: ui-pop
+    start_frame: 139
+    gain_db: -10
+    reason: "parts list"
+  - id: c-break
+    sfx: troll-record-scratch
+    start_frame: 320
+    gain_db: -5
+    reason: "you break it"
+  - id: c-battery
+    sfx: whoosh-soft
+    start_frame: 498
+    gain_db: -8
+    reason: "battery section"
+  - id: c-vah
+    sfx: ui-ding
+    start_frame: 543
+    gain_db: -6
+    reason: "V A Ah"
+  - id: c-bms
+    sfx: punch-impact
+    start_frame: 1088
+    gain_db: -6
+    reason: "BMS bodyguard"
+  - id: c-150a
+    sfx: ui-check
+    start_frame: 1271
+    gain_db: -6
+    reason: "150A"
+  - id: c-cables
+    sfx: whoosh-fast
+    start_frame: 1546
+    gain_db: -8
+    reason: "cables"
+  - id: c-melt
+    sfx: troll-fail-buzzer
+    start_frame: 1871
+    gain_db: -7
+    reason: "Anderson melt"
+  - id: c-controller
+    sfx: whoosh-soft
+    start_frame: 1981
+    gain_db: -8
+    reason: "controller"
+  - id: c-phases
+    sfx: ui-ding
+    start_frame: 2148
+    gain_db: -6
+    reason: "ibat vs iphase"
+  - id: c-motor
+    sfx: whoosh-soft
+    start_frame: 2692
+    gain_db: -8
+    reason: "motor"
+  - id: c-weakest
+    sfx: meme-vine-boom
+    start_frame: 3100
+    gain_db: -5
+    reason: "weakest link punchline 1x"
+  - id: c-cta
+    sfx: ui-pop
+    start_frame: 3272
+    gain_db: -10
+    reason: "EP.02 CTA"

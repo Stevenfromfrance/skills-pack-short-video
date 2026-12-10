@@ -1,0 +1,111 @@
+# Map script beats → pose packs from locked sheets
+# Frames are logical indices L→R on each sheet row (1-based in docs; 0-based in code)
+
+packs:
+  walk:
+    sheet: brand/character/sheets/sheet-mechanic-scientist.jpg
+    region: top_right
+    frame_count: 6
+    loop: true
+    fps_suggest: 8
+    beats: [establishing, transition]
+
+  repair_idle:
+    sheet: brand/character/sheets/sheet-mechanic-scientist.jpg
+    region: bottom_right
+    frame_count: 6
+    loop: true
+    fps_suggest: 6
+    beats: [demo, MS_workbench]
+
+  present:
+    sheet: brand/character/sheets/sheet-educational-presenter.jpg
+    region: top_row
+    frame_count: 6
+    loop: false
+    beats: [teach, MS_gesture, WS_diagram]
+
+  talk_gesture:
+    sheet: brand/character/sheets/sheet-educational-presenter.jpg
+    region: bottom_row
+    frame_count: 6
+    loop: false
+    beats: [explain, recap]
+
+  emotion_surprise:
+    sheet: brand/character/sheets/sheet-expressions.jpg
+    region: top_row
+    indices: [0, 1, 2]
+    beats: [hook]
+
+  emotion_fail:
+    sheet: brand/character/sheets/sheet-expressions.jpg
+    region: top_row
+    indices: [3, 4, 5]
+    beats: [erreur, anti-exemple]
+
+  emotion_think:
+    sheet: brand/character/sheets/sheet-expressions.jpg
+    region: bottom_row
+    indices: [0, 1, 2]
+    beats: [contexte]
+
+  emotion_eureka:
+    sheet: brand/character/sheets/sheet-expressions.jpg
+    region: bottom_row
+    indices: [3, 4, 5]
+    beats: [reveal, recap]
+
+  dance_viral:
+    sheet: brand/character/sheets/sheet-dance.jpg
+    region: top_row
+    frame_count: 6
+    loop: true
+    fps_suggest: 10
+    beats: [cta, meme]
+
+  dance_groove:
+    sheet: brand/character/sheets/sheet-dance.jpg
+    region: bottom_row
+    frame_count: 6
+    loop: true
+    fps_suggest: 10
+    beats: [cta, retention]
+
+beat_defaults:
+  hook: emotion_surprise
+  erreur: emotion_fail
+  teach: present
+  demo: repair_idle
+  reveal: emotion_eureka
+  recap: talk_gesture
+  cta: dance_viral
+
+# Lab v3 pedagogical beats → remastered plans (SAME locked BG, hero only changes)
+lab_v3:
+  catalog: brand/character/refs/lab-v3/scene-catalog.yaml
+  composition_rule: locked_background_only_hero_moves
+  locked_bg: brand/world/environments/lab/v3/locked/bg-lab-empty-LOCKED.png
+  remastered_canon: brand/character/refs/lab-v3/remastered/sandwich-v2
+  remotion_public: projects/ep01-know-your-specs/remotion/public/assets/lab-v3/remastered/sandwich-v2
+  desk_sandwich: true
+  fg_desk: brand/world/environments/lab/v3/locked/fg_desk_LOCKED.png
+
+  beat_map:
+    accueil: plan-welcome-open-palms.png
+    hook_fail: plan-confused-scratch-temple.png
+    teach: plan-present-point-board.png
+    key_idea: plan-point-up-key-idea.png
+    specs_check: plan-read-tablet-glow.png
+    demo: plan-solder-lean-bench.png
+    think: plan-think-chin-right.png
+    stress: plan-adjust-goggles-hip.png
+    eureka: plan-celebrate-fists.png
+    lookback_explain: plan-lookback-point-board.png
+    intro_brand: plan-wrench-tablet-hero.png
+    transition: plan-walk-left-look-cam.png
+    cta: plan-thumbs-up-cta.png
+  remaster_script: tools/gemini/remaster_locked_bg.py
+  banana3_batch: tools/gemini/batch_lab_v3.py
+
+

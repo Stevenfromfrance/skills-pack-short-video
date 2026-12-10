@@ -1,0 +1,8 @@
+fps: 30
+enter_frames: 12
+exit_frames: 10
+stagger_frames: 3
+ken_burns_scale: [1.0, 1.08]
+easing: out-cubic
+grain_opacity: 0.12
+max_overlays: 2

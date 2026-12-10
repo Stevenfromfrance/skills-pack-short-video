@@ -1,0 +1,28 @@
+CHARACTER LOCK v3 — exact series heroine from brand/character/refs + lab-v3 (refs_locked).
+HD pixel / 3D voxel pixel-art style (clean block shading, dark outlines, NOT photoreal, NOT soft anime).
+Adult woman, mixed brown-tan skin, athletic curvy silhouette (full bust, strong thighs/hips).
+Dark brown curly hair in a high messy ponytail/bun with yellow hair tie.
+Large blocky engineer goggles resting on forehead.
+Outfit: open white lab coat over charcoal grey tank top; khaki cargo pants with knee pads;
+brown combat boots; brown leather utility belt with tools (wrench, screwdriver);
+teal/cyan wrist device or handheld scanner / grey tablet; black wristbands.
+Confident playful engineer-scientist pedagogue.
+Always match master-01-hero-walk-repair.jpg AND master-02-lab-present-point.jpg
+(face, proportions, outfit, color blocking, lab desk-sandwich logic).
+
+SCALE LOCK (logical dimensions — NEVER change between frames):
+- Same body as master-02 in-lab: head ≈ 1/6.5 of standing height; curvy athletic NOT slim NOT oversized.
+- Standing height fixed: crown of hair just below top of green chalkboard frame;
+  feet on mid-floor tiles BEHIND the FG workbench; desk lip hides lower shins/boots slightly.
+- Hip width ≈ chalkboard gear drawing width; shoulders narrower than hips; waist defined.
+- Do NOT make her taller/shorter/thinner/thicker between shots — only pose/limbs change.
+- Lean poses: torso tilts, bone lengths stay identical (no perspective morph of the body).
+
+Lab lock: SAME empty lab plate every frame (bg-lab-blank-board-LOCKED).
+Chalkboard DEFAULT = completely BLANK clean green (no formulas, no diagrams) unless beat asks otherwise.
+FG workbench + shelves left + CRT right + window light right stay identical.
+Perspective default: 3/4 view like the sheets / lab-v3 scenes.
+Negative: photoreal, different hairstyle, different skin tone, closed lab coat redesign,
+remove goggles, slim redesign, chubby redesign, child proportions, giant hero, tiny hero,
+extra limbs, modern vector UI, purple glow spam, redesign lab layout, move chalkboard,
+change desk sandwich, rescale character relative to desk/board.

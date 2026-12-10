@@ -1,0 +1,40 @@
+pack_id: series-core-v1
+mood: clean-pedagogic
+palette_ref: brand/colors.yaml
+items:
+  - id: grain-subtle
+    path: grain/subtle-2k.png
+    blend: overlay
+    opacity: 0.12
+    usage: [global]
+    status: missing # générer via skill texture-pack
+  - id: paper-soft
+    path: paper/soft-fiber.png
+    blend: multiply
+    opacity: 0.18
+    usage: [backgrounds]
+    status: missing
+  - id: gradient-brand
+    path: gradients/brand-atmosphere.png
+    blend: normal
+    opacity: 1
+    usage: [backgrounds]
+    status: missing
+  - id: vignette-soft
+    path: overlays/vignette.png
+    blend: multiply
+    opacity: 0.35
+    usage: [global]
+    status: missing
+  - id: glass-panel
+    path: ui/glass-panel.png
+    blend: normal
+    opacity: 0.85
+    usage: [callouts]
+    status: missing
+  - id: noise-mask
+    path: masks/noise-reveal.png
+    blend: normal
+    opacity: 1
+    usage: [transitions]
+    status: missing

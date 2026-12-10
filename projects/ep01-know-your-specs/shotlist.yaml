@@ -1,0 +1,138 @@
+fps: 30
+width: 1080
+height: 1920
+slug: ep01-know-your-specs
+art_system: pixel-engineer-v2
+character_id: ingeniere-01
+duration_frames: 3356  # synced to VO 111.86s @ 30fps
+duration_target_s: [105, 115]
+vo_duration_s: 111.864
+shots:
+  - id: S01
+    beat: hook
+    frames: [0, 240]
+    plan_id: MS_hero
+    env: lab-vertical
+    character_pack: emotion_surprise
+    character_sheet: library/character/sheet-expressions.jpg
+    prop: escooter-purple
+    prop_path: library/vehicles/vehicle-escooter-purple.png
+    on_screen_text: "KNOW YOUR SPECS"
+    kinetic: ["Battery", "BMS", "Cables", "Motor", "Controller"]
+    sfx: [whoosh-soft, troll-record-scratch]
+    motion: kinetic-type
+
+  - id: S02
+    beat: why
+    frames: [240, 600]
+    plan_id: WS_diagram
+    env: chalkboard-vertical
+    character_pack: emotion_fail
+    character_sheet: library/character/sheet-expressions.jpg
+    prop: null
+    on_screen_text: "EVERY PART HAS A LIMIT"
+    sfx: [troll-fail-buzzer, whoosh-soft]
+    motion: type-pop
+
+  - id: S03
+    beat: battery
+    frames: [600, 1260]
+    plan_id: MS_gesture
+    env: lab-vertical
+    character_pack: present
+    character_sheet: library/character/sheet-educational-presenter.jpg
+    prop: cables-red-black
+    prop_path: library/props/connectors/prop-cables-red-black-lugs.png
+    on_screen_text: "V · A · Ah"
+    callouts:
+      - { t: "Voltage = pressure", example: "72V nom / ~84V full" }
+      - { t: "Amps = force", example: "continuous + peak" }
+      - { t: "Ah = tank", example: "runtime, not punch" }
+    sfx: [ui-ding, whoosh-soft]
+    motion: ken-burns-prop
+
+  - id: S04
+    beat: bms
+    frames: [1260, 1710]
+    plan_id: WS_diagram
+    env: chalkboard-vertical
+    character_pack: emotion_eureka
+    character_sheet: library/character/sheet-expressions.jpg
+    prop: null
+    on_screen_text: "BMS = BODYGUARD"
+    callouts:
+      - { t: "Max discharge", example: "e.g. 150A" }
+      - { t: "Often the real ceiling", example: "> controller hype" }
+    sfx: [punch-impact, ui-check]
+    motion: kinetic-type
+
+  - id: S05
+    beat: cables_anderson
+    frames: [1710, 2130]
+    plan_id: PROP_insert
+    env: lab-vertical
+    character_pack: emotion_fail
+    character_sheet: library/character/sheet-expressions.jpg
+    props:
+      - id: cables-red-black
+        path: library/props/connectors/prop-cables-red-black-lugs.png
+      - id: anderson-red-kit
+        path: library/props/connectors/prop-anderson-red-kit.png
+    on_screen_text: "6 AWG · ANDERSON RATING"
+    callouts:
+      - { t: "Anderson", example: "120A / 175A / 350A" }
+      - { t: "Too small = melt", example: "before BMS cuts" }
+    sfx: [troll-record-scratch, whoosh-fast]
+    motion: split-props
+
+  - id: S06
+    beat: controller
+    frames: [2130, 2790]
+    plan_id: MS_workbench
+    env: lab-vertical
+    character_pack: repair_idle
+    character_sheet: library/character/sheet-mechanic-scientist.jpg
+    prop: motor-controller-ecu
+    prop_path: library/props/power/prop-motor-controller-ecu.png
+    on_screen_text: "IBAT vs IPHASE"
+    callouts:
+      - { t: "Voltage class", example: "72V" }
+      - { t: "FarDriver 450 ex.", example: "~200A bat / 450A phase" }
+      - { t: "Ceiling ≠ day-one settings", example: "" }
+    sfx: [ui-ding, whoosh-soft]
+    motion: ken-burns-prop
+
+  - id: S07
+    beat: motor
+    frames: [2790, 3210]
+    plan_id: PROP_insert
+    env: lab-vertical
+    character_pack: present
+    character_sheet: library/character/sheet-educational-presenter.jpg
+    props:
+      - id: hub-motor
+        path: library/props/motors/prop-hub-motor.png
+      - id: bldc-motor-orange
+        path: library/props/motors/prop-bldc-motor-orange-cables.png
+    on_screen_text: "MOTOR LIMITS"
+    callouts:
+      - { t: "Power / Voltage / RPM" }
+      - { t: "Max temp + sensor" }
+      - { t: "Pole pairs", example: "often 16" }
+    sfx: [ui-check, whoosh-soft]
+    motion: dual-prop-swap
+
+  - id: S08
+    beat: payoff
+    frames: [3210, 3450]
+    plan_id: CU_wink_endcard
+    env: lab-vertical
+    character_pack: talk_gesture
+    character_sheet: library/character/sheet-educational-presenter.jpg
+    character_pack_end: dance_viral
+    character_sheet_end: library/character/sheet-dance.jpg
+    prop: null
+    on_screen_text: "WEAKEST LINK WINS"
+    cta_text: "EP.02 — Tune under your ceilings"
+    sfx: [ui-pop, meme-vine-boom]
+    motion: end-card

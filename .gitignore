@@ -1,0 +1,40 @@
+# deps / caches
+node_modules/
+.DS_Store
+__pycache__/
+*.pyc
+.remotion/
+out/
+dist/
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# local tool envs & heavy binaries
+tools/**/.venv/
+tools/tts/models/
+tools/rhubarb/**/*.zip
+tools/rhubarb/Rhubarb-Lip-Sync-*/
+
+# ML weights
+*.pt
+*.onnx
+*.bin
+*.safetensors
+*.gguf
+
+# project renders / temp
+projects/*/export/
+projects/*/qa/frames/
+projects/*/remotion/out/
+*.mp4
+*.wav
+!brand/sfx/**/*.wav
+
+# editor / OS
+.idea/
+.vscode/
+*.swp
+Thumbs.db

@@ -1,0 +1,19 @@
+episode: "EP.01"
+slug: ep01-know-your-specs
+title: "Know your specs"
+savoir_a_transmettre: >
+  Before tuning an e-bike, read the real limits of each part
+  (battery, BMS, cables/Anderson, controller, motor). Weakest link wins.
+audience: e-bike builders / tuners
+language: en
+voice: female
+voice_engine: edge-tts
+voice_id: en-US-JennyNeural
+duree_cible_s: 110  # ~1:45–1:55
+plateformes: [tiktok, youtube_shorts, reels, youtube]
+ton: pedagogique-direct
+visuel: hd-pixel-voxel-engineer
+character: ingeniere-01
+library: brand/library/inventory.yaml
+cta: "Next time: tune calmly under your ceilings. Follow for EP.02."
+monetization_lever: series-retarget  # cliffhanger → EP.02 tuning

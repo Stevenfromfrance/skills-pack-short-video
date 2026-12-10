@@ -1,0 +1,25 @@
+id: pixel-engineer-v2
+name: Pixel Engineer Lab
+style: hd-pixel-voxel  # sheets user = 3D voxel / HD pixel, outlines + block shading
+mood: juicy readable pedagogic EV-mechanic
+setting_default: engineering lab + EV garage
+motifs:
+  - workbench + oscilloscope
+  - chalkboard formulas
+  - CRT / CAD wireframe
+  - BLDC motors / hub motors
+  - phase cables (blue green yellow / orange)
+  - Anderson / power connectors
+  - swingarm / scooter
+  - cooling loops
+lighting: top-left key; hard stepped shades; props on pure black for compositing
+camera_source: brand/world/camera-plans.yaml
+palette_source: brand/world/palette.yaml
+inventory: brand/library/inventory.yaml
+character_skill: character-bible
+art_skill: pixel-engineer-world
+environments:
+  short_default: brand/world/environments/lab/env-lab-vertical-9x16.jpg
+  wide_default: brand/world/environments/lab/env-lab-horizontal-16x9.jpg
+  board_default: brand/world/environments/board/env-chalkboard-vertical-9x16.jpg
+prop_bg: "#000000"

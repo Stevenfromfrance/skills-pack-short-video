@@ -1,0 +1,11 @@
+display: "" # ex: brand/fonts/Display.woff2
+body: "" # captions
+mono: ""
+rules:
+  on_screen_max_words: 8
+  caption_max_chars: 42
+suggested_pairs:
+  - display: "Fraunces"
+    body: "Source Sans 3"
+  - display: "Clash Display"
+    body: "Satoshi"

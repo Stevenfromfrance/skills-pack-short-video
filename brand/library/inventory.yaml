@@ -1,0 +1,129 @@
+version: v3-locked-bg
+locked_at: "2026-12-10"
+style_label: hd-pixel-voxel-engineer
+notes: >
+  HARD RULE: one locked lab plate; only heroine sprite changes between plans.
+  Locked BG: brand/world/environments/lab/v3/locked/bg-lab-empty-LOCKED.png
+  Remastered canon: brand/character/refs/lab-v3/remastered/canon/
+  Remaster: tools/gemini/remaster_locked_bg.py
+  Catalog: brand/character/refs/lab-v3/scene-catalog.yaml
+
+character:
+  - id: master-01
+    path: brand/character/refs/master/master-01-hero-walk-repair.jpg
+    kind: sheet
+    packs: [hero, walk-6, repair-idle-6]
+  - id: master-02-lab-present
+    path: brand/character/refs/master/master-02-lab-present-point.jpg
+    kind: scene
+    packs: [lab-v3-present]
+  - id: pose-present
+    path: brand/character/refs/poses/pose-presenting-explaining.jpg
+    kind: sheet
+    packs: [present-6, talk-gesture-6]
+  - id: expr-emotions
+    path: brand/character/refs/expressions/expr-emotions-sheet.jpg
+    kind: sheet
+    packs: [surprise, angry, confused, happy]
+  - id: pose-dance
+    path: brand/character/refs/poses/pose-dance-viral.jpg
+    kind: sheet
+    packs: [viral-dance-6, groove-6]
+  - id: lab-v3-poses
+    path: brand/character/refs/lab-v3/scenes/9x16/
+    kind: scene_pack
+    packs:
+      - welcome-open-palms
+      - present-point-board
+      - point-up-key-idea
+      - read-tablet-glow
+      - solder-lean-bench
+      - thumbs-up-cta
+      - think-chin-right
+      - celebrate-fists
+      - confused-scratch-temple
+      - adjust-goggles-hip
+      - walk-left-look-cam
+      - lookback-point-board
+
+props:
+  - id: motor-controller-ecu
+    path: brand/world/props/power/prop-motor-controller-ecu.png
+    category: power
+    bg: black
+    teach: [phases, terminals, QC]
+  - id: hub-motor
+    path: brand/world/props/motors/prop-hub-motor.png
+    category: motors
+    bg: black
+    teach: [BLDC phases blue-green-yellow]
+  - id: bldc-motor-orange
+    path: brand/world/props/motors/prop-bldc-motor-orange-cables.png
+    category: motors
+    bg: black
+    teach: [motor anatomy, cables]
+  - id: swingarm-drive-red
+    path: brand/world/props/chassis/prop-swingarm-drive-unit-red.png
+    category: chassis
+    bg: black
+    teach: [drivetrain, cooling]
+  - id: swingarm-balok
+    path: brand/world/props/chassis/prop-swingarm-balok.png
+    category: chassis
+    bg: black
+    teach: [suspension, CNC]
+  - id: cables-red-black
+    path: brand/world/props/connectors/prop-cables-red-black-lugs.png
+    category: connectors
+    bg: black
+    teach: [polarity, battery]
+  - id: anderson-red-kit
+    path: brand/world/props/connectors/prop-anderson-red-kit.png
+    category: connectors
+    bg: black
+    teach: [connectors, crimp]
+  - id: pc-cooling-pack
+    path: brand/world/props/cooling/prop-pc-cooling-pack.png
+    category: cooling
+    bg: black
+    teach: [cooling loop, thermal paste]
+
+vehicles:
+  - id: escooter-purple
+    path: brand/world/vehicles/vehicle-escooter-purple.png
+    bg: black
+    teach: [EV overview, hub motor context]
+
+environments:
+  - id: lab-vertical
+    path: brand/world/environments/lab/env-lab-vertical-9x16.jpg
+    aspect: "9:16"
+    use: [shorts_bg, establishing]
+  - id: lab-horizontal
+    path: brand/world/environments/lab/env-lab-horizontal-16x9.jpg
+    aspect: "16:9"
+    use: [youtube_long, broll_wide, crop_to_9x16_center]
+  - id: lab-v3-hero-present
+    path: brand/world/environments/lab/v3/env-lab-hero-present-9x16.jpg
+    aspect: "9:16"
+    use: [shorts_bg, teach, desk_sandwich]
+  - id: lab-v3-storyboard-5beat
+    path: brand/world/environments/lab/v3/storyboard-5beat-16x9.jpg
+    aspect: "16:9"
+    use: [beat_map, storyboard]
+  - id: chalkboard-vertical
+    path: brand/world/environments/board/env-chalkboard-vertical-9x16.jpg
+    aspect: "9:16"
+    use: [diagram_overlay, formula, recap]
+
+composites_recommended:
+  - name: teach_in_lab
+    layers: [lab-vertical, character present_explain, prop hero]
+  - name: lab_v3_desk_sandwich
+    layers: [lab-v3-hero-present OR env-lab-empty (Banana), hero-cutout, fg desk]
+  - name: chalkboard_lesson
+    layers: [chalkboard-vertical, character present_explain]
+  - name: part_focus
+    layers: [black, prop, kinetic type]
+  - name: scooter_story
+    layers: [lab-vertical or black, escooter-purple, character MS_hero]

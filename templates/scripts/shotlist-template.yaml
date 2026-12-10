@@ -1,0 +1,63 @@
+fps: 30
+width: 1080
+height: 1920
+slug: mon-slug
+art_system: pixel-engineer-v2
+character_id: ingeniere-01
+duration_frames: 900
+shots:
+  - id: S01
+    beat: hook
+    frames: [0, 90]
+    type: pixel_scene
+    plan_id: MS_gesture
+    env: lab-vertical
+    character_pack: emotion_surprise
+    prop: null
+    description: "Perso réagit à l'erreur"
+    on_screen_text: ""
+    motion: kinetic-type
+  - id: S02
+    beat: b1
+    frames: [90, 240]
+    type: pixel_scene
+    plan_id: WS_diagram
+    env: chalkboard-vertical
+    character_pack: present
+    prop: null
+    description: "Explication au tableau"
+    on_screen_text: ""
+    motion: kinetic-type
+  - id: S03
+    beat: b2
+    frames: [240, 420]
+    type: pixel_scene
+    plan_id: MS_workbench
+    env: lab-vertical
+    character_pack: repair_idle
+    prop: hub-motor
+    description: "Démo pièce"
+    on_screen_text: ""
+    motion: ken-burns-prop
+  - id: S04
+    beat: recap
+    frames: [420, 540]
+    type: pixel_scene
+    plan_id: MS_hero
+    env: lab-vertical
+    character_pack: talk_gesture
+    prop: null
+    description: "Règle"
+    on_screen_text: ""
+    motion: type-pop
+  - id: S05
+    beat: cta
+    frames: [540, 630]
+    type: pixel_scene
+    plan_id: CU_wink_endcard
+    env: lab-vertical
+    character_pack: dance_viral
+    prop: null
+    description: "CTA"
+    on_screen_text: ""
+    motion: end-card

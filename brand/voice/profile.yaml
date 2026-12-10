@@ -1,0 +1,18 @@
+engine: chatterbox
+language: en
+speaking_rate: 1.0
+style: pedagogique-direct
+clone_ref: brand/voice/clone-ref.wav
+clone_ref_prompt: brand/voice/clone-ref-12s.wav
+clone_ref_raw: brand/voice/clone-ref-raw.wav
+studio_master: brand/voice/studio-master.wav
+source_sample: "/Users/savagesear/Desktop/WhatsApp Ptt 2026-12-09 at 23.25.03.ogg"
+edge_voice: en-US-JennyNeural
+kokoro_voice: ""
+loudness_lufs: -14
+peak_db: -1.5
+gender: female
+notes: >
+  User English voice locked from WhatsApp PTT.
+  Studio chain: HPF/LPF + denoise + EQ presence + compressor + gate + limiter + loudnorm -14 LUFS.
+  Chatterbox zero-shot uses clone-ref-12s.wav as audio_prompt.

@@ -1,0 +1,135 @@
+pack_id: sfx-core-v1
+mood: pedagogic-meme
+notes: >
+  Remplir les fichiers wav/mp3. Priorité licence commerciale claire.
+  Les ids sont stables — les cues.yaml des projets pointent ici.
+items:
+  # --- whoosh / transitions ---
+  - id: whoosh-soft
+    path: whoosh/soft-01.wav
+    category: whoosh
+    mood: clean
+    max_db: -12
+    tags: [transition]
+    status: ready
+  - id: whoosh-fast
+    path: whoosh/fast-01.wav
+    category: whoosh
+    mood: energy
+    max_db: -12
+    tags: [transition, cut]
+    status: ready
+  - id: whoosh-reverse
+    path: whoosh/reverse-01.wav
+    category: whoosh
+    mood: tension
+    max_db: -14
+    tags: [pre-reveal]
+    status: ready
+
+  # --- UI pédagogique ---
+  - id: ui-ding
+    path: ui/ding-correct.wav
+    category: ui
+    mood: success
+    max_db: -10
+    tags: [recap, correct]
+    status: ready
+  - id: ui-check
+    path: ui/check-pop.wav
+    category: ui
+    mood: success
+    max_db: -12
+    tags: [checklist]
+    status: ready
+  - id: ui-pop
+    path: ui/pop-cta.wav
+    category: ui
+    mood: soft
+    max_db: -14
+    tags: [cta]
+    status: ready
+  - id: ui-error
+    path: ui/error-soft.wav
+    category: ui
+    mood: fail
+    max_db: -12
+    tags: [erreur]
+    status: ready
+
+  # --- punch ---
+  - id: punch-impact
+    path: punch/impact-01.wav
+    category: punch
+    mood: reveal
+    max_db: -9
+    tags: [reveal, chiffre]
+    status: ready
+  - id: punch-bass
+    path: punch/bass-hit.wav
+    category: punch
+    mood: heavy
+    max_db: -10
+    tags: [punchline]
+    status: ready
+
+  # --- meme (1–2 max / short) ---
+  - id: meme-vine-boom
+    path: meme/vine-boom.wav
+    category: meme
+    mood: punch
+    max_db: -9
+    tags: [reveal, punchline]
+    status: ready
+    note: "1× max par short"
+  - id: meme-airhorn
+    path: meme/airhorn.wav
+    category: meme
+    mood: hype
+    max_db: -14
+    tags: [rare]
+    status: ready
+  - id: meme-sad-trombone
+    path: meme/sad-trombone.wav
+    category: meme
+    mood: fail
+    max_db: -12
+    tags: [anti-exemple]
+    status: ready
+
+  # --- troll / fail ---
+  - id: troll-record-scratch
+    path: troll/record-scratch.wav
+    category: troll
+    mood: fail
+    max_db: -8
+    tags: [erreur, hook]
+    status: ready
+  - id: troll-bruh
+    path: troll/bruh.wav
+    category: troll
+    mood: fail
+    max_db: -10
+    tags: [erreur]
+    status: ready
+  - id: troll-fail-buzzer
+    path: troll/fail-buzzer.wav
+    category: troll
+    mood: fail
+    max_db: -10
+    tags: [ne-fais-pas-ca]
+    status: ready
+  - id: troll-windows-error
+    path: troll/windows-error.wav
+    category: troll
+    mood: comic
+    max_db: -12
+    tags: [tech-fail]
+    status: ready
+  - id: troll-cricket
+    path: troll/crickets.wav
+    category: troll
+    mood: awkward
+    max_db: -14
+    tags: [silence-gene]
+    status: ready

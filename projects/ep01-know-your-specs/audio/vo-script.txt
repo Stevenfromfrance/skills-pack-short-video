@@ -1,0 +1,15 @@
+Before you tweak anything on your e-bike, there’s one thing to do first: know the specs of your parts. Battery, BMS, cables, hub motor, controller.
+
+Why? Because every part has a limit. And if you ask for more than it can give, you break it. Knowing your numbers means knowing how far you can push without frying your hardware.
+
+We start with the battery. Three numbers to remember: voltage in volts, current in amps, and capacity in amp-hours. Voltage is like electrical pressure. Often seventy-two volts nominal, and about eighty-four volts when it’s full. Amps are the force it can deliver: continuous, and peak for a short burst. Amp-hours are the tank size: how long it lasts — not how hard it can punch in one hit.
+
+Right after that: the BMS — your battery’s bodyguard. It cuts power if you pull too hard, or if things get too hot. Note its max discharge amps — for example one hundred fifty amps. And honestly? That’s often the most important limit on the whole build. Bigger than the big number on your controller.
+
+And look at your cables too. Their thickness matters a lot — for example six AWG. Same with Anderson connectors: there are several ratings — one hundred twenty, one hundred seventy-five, three hundred fifty amps. An Anderson that’s too small can melt before the BMS even has time to cut.
+
+Then the controller — the box that drives the motor. Note its voltage class, for example seventy-two volts. And especially two currents: battery current, what it pulls from the pack, and phase current, what it sends to the motor through the three big wires. Example: a FarDriver four-fifty — about two hundred amps on the battery side, and four hundred fifty on the phases. That’s the box’s ceiling — not what you set on day one. Your BMS, your cables, and your motor often fail before it does.
+
+And the wheel — your hub motor. Note the manufacturer power rating, the intended voltage, the intended RPM — revolutions per minute — the max temperature, the temperature sensor type, and the number of pole pairs — often sixteen. Those numbers tell you what the motor can take without cooking.
+
+In the end, the weakest link always decides — often the BMS or the cables. Not the biggest marketing number. Next time: we tune calmly under your ceilings.

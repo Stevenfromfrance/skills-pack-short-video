@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:04.667
+Before you tweak anything on your e-bike, there’s one thing to do first: know the specs of your parts.
+
+00:00:04.633 --> 00:00:07.933
+Battery, B.M.S., cables, hub motor, controller.
+
+00:00:07.933 --> 00:00:08.833
+Why?
+
+00:00:08.833 --> 00:00:10.667
+Because every part has a limit.
+
+00:00:10.667 --> 00:00:13.267
+And if you ask for more than it can give… you break it.
+
+00:00:13.267 --> 00:00:16.600
+Knowing your numbers means knowing how far you can push without frying your hardware.
+
+00:00:16.600 --> 00:00:18.100
+We start with the battery.
+
+00:00:18.100 --> 00:00:23.267
+Three numbers to remember: voltage — in volts — current — in amps — and capacity — in amp-hours.
+
+00:00:23.267 --> 00:00:25.200
+Voltage is like electrical “pressure.
+
+00:00:25.200 --> 00:00:28.700
+Often seventy-two volts nominal… and about eighty-four volts when it’s full.
+
+00:00:28.700 --> 00:00:32.367
+Amps are the “force” it can deliver: continuous, and peak for a short burst.
+
+00:00:32.367 --> 00:00:36.200
+Amp-hours are the “tank”: how long it lasts — not how hard it can punch in one hit.
+
+00:00:36.200 --> 00:00:39.200
+Right after that: the B.M.S. — your battery’s bodyguard.
+
+00:00:39.200 --> 00:00:42.300
+It cuts power if you pull too hard, or if things get too hot.
+
+00:00:42.300 --> 00:00:45.667
+Note its max discharge amps — for example one hundred fifty amps.
+
+00:00:45.667 --> 00:00:46.867
+And honestly?
+
+00:00:46.867 --> 00:00:49.367
+That’s often the most important limit on the whole build.
+
+00:00:49.367 --> 00:00:51.467
+Bigger than the big number on your controller.
+
+00:00:51.467 --> 00:00:53.100
+And look at your cables too.
+
+00:00:53.100 --> 00:00:56.333
+Their thickness matters a lot — for example six AWG.
+
+00:00:56.333 --> 00:01:02.300
+Same with Anderson connectors: there are several ratings — one hundred twenty amps, one hundred seventy-five, three hundred fifty…
+
+00:01:02.300 --> 00:01:05.967
+An Anderson that’s too small can melt before the B.M.S. even has time to cut.
+
+00:01:05.967 --> 00:01:08.533
+Then the controller — the box that drives the motor.
+
+00:01:08.533 --> 00:01:11.533
+Note its voltage class, for example seventy-two volts.
+
+00:01:11.533 --> 00:01:17.833
+And especially two currents: battery current — what it pulls from the pack — and phase current — what it sends to the motor through the three big wires.
+
+00:01:17.833 --> 00:01:23.267
+Example: a Far Driver four-fifty — about two hundred amps on the battery side, four hundred fifty on the phases.
+
+00:01:23.267 --> 00:01:26.067
+That’s the box’s ceiling… not what you set on day one.
+
+00:01:26.067 --> 00:01:29.633
+Your B.M.S., your cables, and your motor often fail before it does.
+
+00:01:29.633 --> 00:01:31.333
+And the wheel — your motor.
+
+00:01:31.333 --> 00:01:40.533
+Note the manufacturer power rating, the intended voltage, the intended R.P.M. — revolutions per minute — the max temperature, the temperature sensor type, and the number of pole pairs — often sixteen.
+
+00:01:40.533 --> 00:01:43.200
+Those numbers tell you what the motor can take without cooking.
+
+00:01:43.200 --> 00:01:47.133
+In the end, the weakest link always decides — often the B.M.S. or the cables.
+
+00:01:47.133 --> 00:01:48.933
+Not the biggest marketing number.
+
+00:01:48.933 --> 00:01:51.833
+Next time: we tune calmly… under your ceilings.

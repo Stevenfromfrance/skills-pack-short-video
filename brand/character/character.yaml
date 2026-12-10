@@ -1,0 +1,87 @@
+id: ingeniere-01
+display_name: ""  # à nommer
+refs_locked: true
+version: v2-user-refs
+style: hd-pixel-voxel-engineer  # 3D voxel / HD pixel art (pas chunky 8-bit naïf)
+
+identity:
+  gender: female
+  age: adult
+  ethnicity_look: metisse / brown-tan skin
+  skin: brown-tan (mid brown)
+  hair: dark brown curly, high messy ponytail/bun, yellow hair tie
+  body: curvy athletic — full bust, strong thighs/hips, defined waist
+  scale_lock:
+    canon_in_lab: brand/character/refs/master/master-02-lab-present-point.jpg
+    canon_sheet: brand/character/refs/master/master-01-hero-walk-repair.jpg
+    head_to_height: ~1/6.5
+    standing_vs_board: crown just below chalkboard top frame
+    standing_vs_desk: feet on mid-floor tiles behind FG workbench; desk hides lower shins
+    hip_width: ≈ chalkboard gear drawing width
+    forbid: [slim_redesign, chubby_redesign, taller_hero, shorter_hero, child_proportions]
+  face: soft features, confident pedagogue
+  outfit_core: >
+    Open white lab coat over charcoal/grey tank top;
+    khaki/olive cargo pants with knee pads;
+    brown combat boots;
+    brown leather tool belt with wrenches/screwdrivers;
+    large blocky engineer goggles on forehead;
+    teal/cyan smartwatch or handheld scanner;
+    black wristbands
+  vibe: competent, playful, attractive engineer-scientist
+  signature_props: [wrench, handheld-scanner, tablet]
+
+locks:
+  - match refs in brand/character/refs/ exactly
+  - never change skin tone, hair, silhouette, outfit family
+  - always 3/4 view unless a sheet pose says otherwise
+  - goggles stay on forehead (default)
+  - lab coat open, cargo + tool belt always
+
+refs:
+  master:
+    - brand/character/refs/master/master-01-hero-walk-repair.jpg
+    - brand/character/refs/master/master-02-lab-present-point.jpg
+  poses:
+    - brand/character/refs/poses/pose-presenting-explaining.jpg
+    - brand/character/refs/poses/pose-dance-viral.jpg
+    - brand/character/refs/poses/pose-welcome-open-palms.jpg
+    - brand/character/refs/poses/pose-thumbs-up-cta.jpg
+    - brand/character/refs/poses/pose-solder-lean.jpg
+    - brand/character/refs/poses/pose-point-up.jpg
+    - brand/character/refs/poses/pose-read-tablet.jpg
+  expressions:
+    - brand/character/refs/expressions/expr-emotions-sheet.jpg
+  sheets:
+    - brand/character/sheets/sheet-mechanic-scientist.jpg
+    - brand/character/sheets/sheet-educational-presenter.jpg
+    - brand/character/sheets/sheet-expressions.jpg
+    - brand/character/sheets/sheet-dance.jpg
+  lab_v3:
+    catalog: brand/character/refs/lab-v3/scene-catalog.yaml
+    scenes: brand/character/refs/lab-v3/scenes/9x16/
+    cutouts: brand/character/sprites/lab-v3/hero-cutouts/
+
+animation_packs:
+  - id: walk
+    sheet: sheet-mechanic-scientist.jpg
+    frames: 6
+    use: [establishing, transition]
+  - id: repair_idle
+    sheet: sheet-mechanic-scientist.jpg
+    frames: 6
+    use: [demo, workbench]
+  - id: present_explain
+    sheet: sheet-educational-presenter.jpg
+    frames: 12
+    use: [teach, WS_diagram, MS_gesture]
+  - id: emotions
+    sheet: sheet-expressions.jpg
+    frames: 12
+    use: [hook, fail, eureka, cta]
+  - id: dance_viral
+    sheet: sheet-dance.jpg
+    frames: 12
+    use: [cta, retention, meme-beat]
+
+prompt_lock_file: brand/character/prompt_lock.txt

@@ -1,0 +1,259 @@
+{
+  "rule": "desk_sandwich",
+  "desk_line": 683,
+  "bg_sha": "bdaeff3eda3ef2a60d13708735832ea624b1d242a64756d0e9d1246a246da5ee",
+  "assets": [
+    {
+      "id": "adjust-goggles-hip",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/refs/lab-v3/scenes/9x16/scene-adjust-goggles-hip.jpg",
+      "x": 169,
+      "y": 222,
+      "x_frac": 0.56,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "back-point-board",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/refs/lab-v3/scenes/9x16/scene-back-point-board.jpg",
+      "x": 201,
+      "y": 222,
+      "x_frac": 0.48,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "celebrate-fists",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/refs/lab-v3/scenes/9x16/scene-celebrate-fists.jpg",
+      "x": 188,
+      "y": 222,
+      "x_frac": 0.56,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "confused-scratch-temple",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/refs/lab-v3/scenes/9x16/scene-confused-scratch-temple.jpg",
+      "x": 195,
+      "y": 222,
+      "x_frac": 0.56,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "lookback-point-board",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/refs/lab-v3/scenes/9x16/scene-lookback-point-board.jpg",
+      "x": 220,
+      "y": 222,
+      "x_frac": 0.48,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "point-up-key-idea",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/refs/lab-v3/scenes/9x16/scene-point-up-key-idea.jpg",
+      "x": 248,
+      "y": 222,
+      "x_frac": 0.5,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "present-center-gesture-board",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/refs/lab-v3/scenes/9x16/scene-present-center-gesture-board.jpg",
+      "x": 68,
+      "y": 222,
+      "x_frac": 0.5,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "present-point-board",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/refs/lab-v3/scenes/9x16/scene-present-point-board.jpg",
+      "x": 236,
+      "y": 222,
+      "x_frac": 0.5,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "present-right-zone",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/refs/lab-v3/scenes/9x16/scene-present-right-zone.jpg",
+      "x": 205,
+      "y": 222,
+      "x_frac": 0.56,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "read-tablet-glow",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/refs/lab-v3/scenes/9x16/scene-read-tablet-glow.jpg",
+      "x": 255,
+      "y": 222,
+      "x_frac": 0.5,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "solder-lean-bench",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/refs/lab-v3/scenes/9x16/scene-solder-lean-bench.jpg",
+      "x": 157,
+      "y": 222,
+      "x_frac": 0.5,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "think-chin-right",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/refs/lab-v3/scenes/9x16/scene-think-chin-right.jpg",
+      "x": 206,
+      "y": 222,
+      "x_frac": 0.56,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "thumbs-up-cta",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/refs/lab-v3/scenes/9x16/scene-thumbs-up-cta.jpg",
+      "x": 200,
+      "y": 222,
+      "x_frac": 0.56,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "walk-left-look-cam",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/refs/lab-v3/scenes/9x16/scene-walk-left-look-cam.jpg",
+      "x": 205,
+      "y": 222,
+      "x_frac": 0.44,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "walk-to-board-alt",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/refs/lab-v3/scenes/9x16/scene-walk-to-board-alt.jpg",
+      "x": 230,
+      "y": 222,
+      "x_frac": 0.48,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "walk-to-board-back",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/refs/lab-v3/scenes/9x16/scene-walk-to-board-back.jpg",
+      "x": 230,
+      "y": 222,
+      "x_frac": 0.48,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "welcome-open-palms",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/refs/lab-v3/scenes/9x16/scene-welcome-open-palms.jpg",
+      "x": 156,
+      "y": 222,
+      "x_frac": 0.44,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "wrench-tablet-hero",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/refs/lab-v3/scenes/9x16/scene-wrench-tablet-hero.jpg",
+      "x": 245,
+      "y": 222,
+      "x_frac": 0.5,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "pose-01-welcome",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/sprites/lab-v3/hero-poses-only/hero-01-welcome.png",
+      "x": 151,
+      "y": 222,
+      "x_frac": 0.44,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "pose-02-point",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/sprites/lab-v3/hero-poses-only/hero-02-point.png",
+      "x": 224,
+      "y": 222,
+      "x_frac": 0.5,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "pose-03-point-up",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/sprites/lab-v3/hero-poses-only/hero-03-point-up.png",
+      "x": 242,
+      "y": 222,
+      "x_frac": 0.5,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "pose-04-tablet",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/sprites/lab-v3/hero-poses-only/hero-04-tablet.png",
+      "x": 261,
+      "y": 222,
+      "x_frac": 0.5,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "pose-05-thumbs",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/sprites/lab-v3/hero-poses-only/hero-05-thumbs.png",
+      "x": 296,
+      "y": 222,
+      "x_frac": 0.56,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "pose-06-think",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/sprites/lab-v3/hero-poses-only/hero-06-think.png",
+      "x": 305,
+      "y": 222,
+      "x_frac": 0.56,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "pose-07-confused",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/sprites/lab-v3/hero-poses-only/hero-07-confused.png",
+      "x": 294,
+      "y": 222,
+      "x_frac": 0.56,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "pose-08-celebrate",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/sprites/lab-v3/hero-poses-only/hero-08-celebrate.png",
+      "x": 248,
+      "y": 222,
+      "x_frac": 0.56,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "pose-09-wave",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/sprites/lab-v3/hero-poses-only/hero-09-wave.png",
+      "x": 244,
+      "y": 222,
+      "x_frac": 0.5,
+      "desk_line": 683,
+      "feet_y": 836
+    },
+    {
+      "id": "pose-10-solder",
+      "source": "/Users/savagesear/skills pack too make video/brand/character/sprites/lab-v3/hero-poses-only/hero-10-solder.png",
+      "x": 233,
+      "y": 222,
+      "x_frac": 0.5,
+      "desk_line": 683,
+      "feet_y": 836
+    }
+  ]
+}

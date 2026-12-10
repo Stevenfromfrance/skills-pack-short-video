@@ -1,0 +1,19 @@
+engine: chatterbox
+voice: user-clone-en
+clone_ref: brand/voice/clone-ref-12s.wav
+source_sample: WhatsApp Ptt 2026-12-09 at 23.25.03.ogg
+studio_master_sample: brand/voice/studio-master.wav
+language: en
+gender: female
+device: mps
+loudness_lufs: -14
+peak_db: -1.5
+duration_s: 111.93
+pace: atempo=1.64
+status: ready
+notes: >
+  1) WhatsApp EN voice studio-mastered (-18.6 → -14.4 LUFS).
+  2) Chatterbox zero-shot clone of full EP.01 script (~3:03 raw).
+  3) Paced to ~1:52 for episode window; remixed with SFX cues.
+  Listen: projects/ep01-know-your-specs/audio/vo.wav (clean) and mix.wav (with SFX).
+  Slow studio clone kept at vo-clone-studio-slow.wav.

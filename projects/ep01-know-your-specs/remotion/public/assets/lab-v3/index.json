@@ -1,0 +1,45 @@
+{
+  "hero": [
+    "hero-adjust-goggles-hip.png",
+    "hero-celebrate-fists.png",
+    "hero-confused-scratch-temple.png",
+    "hero-lookback-point-board.png",
+    "hero-point-up-key-idea.png",
+    "hero-present-point-board.png",
+    "hero-present-right-zone.png",
+    "hero-read-tablet-glow.png",
+    "hero-solder-lean-bench.png",
+    "hero-think-chin-right.png",
+    "hero-thumbs-up-cta.png",
+    "hero-walk-left-look-cam.png",
+    "hero-welcome-open-palms.png",
+    "hero-wrench-tablet-hero.png"
+  ],
+  "scenes": [
+    "scene-adjust-goggles-hip.jpg",
+    "scene-back-point-board.jpg",
+    "scene-celebrate-fists.jpg",
+    "scene-confused-scratch-temple.jpg",
+    "scene-lookback-point-board.jpg",
+    "scene-point-up-key-idea.jpg",
+    "scene-present-center-gesture-board.jpg",
+    "scene-present-point-board.jpg",
+    "scene-present-right-zone.jpg",
+    "scene-read-tablet-glow.jpg",
+    "scene-solder-lean-bench.jpg",
+    "scene-think-chin-right.jpg",
+    "scene-thumbs-up-cta.jpg",
+    "scene-walk-left-look-cam.jpg",
+    "scene-walk-to-board-alt.jpg",
+    "scene-walk-to-board-back.jpg",
+    "scene-welcome-open-palms.jpg",
+    "scene-wrench-tablet-hero.jpg"
+  ],
+  "storyboard": [
+    "01-accueil.jpg",
+    "02-theorie.jpg",
+    "03-lecon.jpg",
+    "04-pratique.jpg",
+    "05-synthese.jpg"
+  ]
+}

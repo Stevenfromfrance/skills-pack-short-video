@@ -1,0 +1,524 @@
+[
+  {
+    "path": "assets/character/arm_left_idle.png",
+    "w": 284,
+    "h": 496,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.1091
+  },
+  {
+    "path": "assets/character/arm_left_point.png",
+    "w": 284,
+    "h": 496,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.1091
+  },
+  {
+    "path": "assets/character/arm_right_chin.png",
+    "w": 284,
+    "h": 496,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.0568
+  },
+  {
+    "path": "assets/character/arm_right_gesture.png",
+    "w": 284,
+    "h": 496,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.0568
+  },
+  {
+    "path": "assets/character/body_full.png",
+    "w": 284,
+    "h": 496,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.3347
+  },
+  {
+    "path": "assets/character/eyes_closed.png",
+    "w": 256,
+    "h": 126,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.0082
+  },
+  {
+    "path": "assets/character/eyes_open.png",
+    "w": 256,
+    "h": 126,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.0
+  },
+  {
+    "path": "assets/character/head_base.png",
+    "w": 284,
+    "h": 496,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.0618
+  },
+  {
+    "path": "assets/character/mouth_A.png",
+    "w": 48,
+    "h": 28,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.1734
+  },
+  {
+    "path": "assets/character/mouth_B.png",
+    "w": 48,
+    "h": 28,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.2135
+  },
+  {
+    "path": "assets/character/mouth_C.png",
+    "w": 48,
+    "h": 28,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.3281
+  },
+  {
+    "path": "assets/character/mouth_D.png",
+    "w": 48,
+    "h": 28,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.4732
+  },
+  {
+    "path": "assets/character/mouth_E.png",
+    "w": 48,
+    "h": 28,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.285
+  },
+  {
+    "path": "assets/character/mouth_F.png",
+    "w": 48,
+    "h": 28,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.1198
+  },
+  {
+    "path": "assets/character/mouth_G.png",
+    "w": 48,
+    "h": 28,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.2135
+  },
+  {
+    "path": "assets/character/mouth_X.png",
+    "w": 48,
+    "h": 28,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.1734
+  },
+  {
+    "path": "assets/character/torso_base.png",
+    "w": 284,
+    "h": 496,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.2765
+  },
+  {
+    "path": "library/character/sheet-dance.jpg",
+    "w": 1024,
+    "h": 576,
+    "mode": "RGB",
+    "has_alpha": false,
+    "transparent": false,
+    "opaque_ratio": null
+  },
+  {
+    "path": "library/character/sheet-educational-presenter.jpg",
+    "w": 1024,
+    "h": 576,
+    "mode": "RGB",
+    "has_alpha": false,
+    "transparent": false,
+    "opaque_ratio": null
+  },
+  {
+    "path": "library/character/sheet-expressions.jpg",
+    "w": 1024,
+    "h": 576,
+    "mode": "RGB",
+    "has_alpha": false,
+    "transparent": false,
+    "opaque_ratio": null
+  },
+  {
+    "path": "library/character/sheet-mechanic-scientist.jpg",
+    "w": 1024,
+    "h": 576,
+    "mode": "RGB",
+    "has_alpha": false,
+    "transparent": false,
+    "opaque_ratio": null
+  },
+  {
+    "path": "library/character-refs/expressions/expr-emotions-sheet.jpg",
+    "w": 1024,
+    "h": 576,
+    "mode": "RGB",
+    "has_alpha": false,
+    "transparent": false,
+    "opaque_ratio": null
+  },
+  {
+    "path": "library/character-refs/master/master-01-hero-walk-repair.jpg",
+    "w": 1024,
+    "h": 576,
+    "mode": "RGB",
+    "has_alpha": false,
+    "transparent": false,
+    "opaque_ratio": null
+  },
+  {
+    "path": "library/character-refs/poses/pose-dance-viral.jpg",
+    "w": 1024,
+    "h": 576,
+    "mode": "RGB",
+    "has_alpha": false,
+    "transparent": false,
+    "opaque_ratio": null
+  },
+  {
+    "path": "library/character-refs/poses/pose-presenting-explaining.jpg",
+    "w": 1024,
+    "h": 576,
+    "mode": "RGB",
+    "has_alpha": false,
+    "transparent": false,
+    "opaque_ratio": null
+  },
+  {
+    "path": "library/environments/board/env-chalkboard-clean.jpg",
+    "w": 576,
+    "h": 1024,
+    "mode": "RGB",
+    "has_alpha": false,
+    "transparent": false,
+    "opaque_ratio": null
+  },
+  {
+    "path": "library/environments/board/env-chalkboard-vertical-9x16.jpg",
+    "w": 576,
+    "h": 1024,
+    "mode": "RGB",
+    "has_alpha": false,
+    "transparent": false,
+    "opaque_ratio": null
+  },
+  {
+    "path": "library/environments/lab/bg_lab_back.png",
+    "w": 576,
+    "h": 1024,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": false,
+    "opaque_ratio": 1.0
+  },
+  {
+    "path": "library/environments/lab/env-lab-back.png",
+    "w": 576,
+    "h": 1024,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": false,
+    "opaque_ratio": 1.0
+  },
+  {
+    "path": "library/environments/lab/env-lab-desk-fg.png",
+    "w": 576,
+    "h": 1024,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.25
+  },
+  {
+    "path": "library/environments/lab/env-lab-horizontal-16x9.jpg",
+    "w": 1024,
+    "h": 576,
+    "mode": "RGB",
+    "has_alpha": false,
+    "transparent": false,
+    "opaque_ratio": null
+  },
+  {
+    "path": "library/environments/lab/env-lab-vertical-9x16.jpg",
+    "w": 576,
+    "h": 1024,
+    "mode": "RGB",
+    "has_alpha": false,
+    "transparent": false,
+    "opaque_ratio": null
+  },
+  {
+    "path": "library/environments/lab/fg_lab_desk.png",
+    "w": 576,
+    "h": 1024,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.25
+  },
+  {
+    "path": "library/props/chassis/prop-swingarm-balok.png",
+    "w": 1024,
+    "h": 1024,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.1936
+  },
+  {
+    "path": "library/props/chassis/prop-swingarm-drive-unit-red.png",
+    "w": 1024,
+    "h": 1024,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.4108
+  },
+  {
+    "path": "library/props/connectors/prop-anderson-red-kit.png",
+    "w": 1024,
+    "h": 1024,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.2617
+  },
+  {
+    "path": "library/props/connectors/prop-cables-red-black-lugs.png",
+    "w": 1024,
+    "h": 1024,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.1827
+  },
+  {
+    "path": "library/props/cooling/prop-pc-cooling-pack.png",
+    "w": 1024,
+    "h": 1024,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.2963
+  },
+  {
+    "path": "library/props/motors/prop-bldc-motor-orange-cables.png",
+    "w": 1024,
+    "h": 1024,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.3223
+  },
+  {
+    "path": "library/props/motors/prop-hub-motor.png",
+    "w": 1024,
+    "h": 1024,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.2585
+  },
+  {
+    "path": "library/props/power/prop-motor-controller-ecu.png",
+    "w": 1024,
+    "h": 1024,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.4084
+  },
+  {
+    "path": "library/sprites/dance/hero.png",
+    "w": 343,
+    "h": 496,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.2742
+  },
+  {
+    "path": "library/sprites/expressions/hero.png",
+    "w": 265,
+    "h": 495,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.3239
+  },
+  {
+    "path": "library/sprites/mechanic/hero.png",
+    "w": 293,
+    "h": 468,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.3443
+  },
+  {
+    "path": "library/sprites/presenter/hero.png",
+    "w": 284,
+    "h": 496,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.3347
+  },
+  {
+    "path": "library/sprites/presenter/present-01.png",
+    "w": 94,
+    "h": 165,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.334
+  },
+  {
+    "path": "library/sprites/presenter/present-02.png",
+    "w": 94,
+    "h": 165,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.2799
+  },
+  {
+    "path": "library/sprites/presenter/present-03.png",
+    "w": 94,
+    "h": 165,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.2521
+  },
+  {
+    "path": "library/sprites/presenter/present-04.png",
+    "w": 94,
+    "h": 165,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.2458
+  },
+  {
+    "path": "library/sprites/presenter/present-05.png",
+    "w": 94,
+    "h": 165,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.2625
+  },
+  {
+    "path": "library/sprites/presenter/present-06.png",
+    "w": 72,
+    "h": 165,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.3424
+  },
+  {
+    "path": "library/sprites/presenter/talk-01.png",
+    "w": 94,
+    "h": 170,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.3312
+  },
+  {
+    "path": "library/sprites/presenter/talk-02.png",
+    "w": 94,
+    "h": 170,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.3053
+  },
+  {
+    "path": "library/sprites/presenter/talk-03.png",
+    "w": 94,
+    "h": 170,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.2696
+  },
+  {
+    "path": "library/sprites/presenter/talk-04.png",
+    "w": 94,
+    "h": 170,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.262
+  },
+  {
+    "path": "library/sprites/presenter/talk-05.png",
+    "w": 94,
+    "h": 170,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.2353
+  },
+  {
+    "path": "library/sprites/presenter/talk-06.png",
+    "w": 92,
+    "h": 167,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.2329
+  },
+  {
+    "path": "library/vehicles/vehicle-escooter-purple.png",
+    "w": 1024,
+    "h": 1024,
+    "mode": "RGBA",
+    "has_alpha": true,
+    "transparent": true,
+    "opaque_ratio": 0.3273
+  }
+]

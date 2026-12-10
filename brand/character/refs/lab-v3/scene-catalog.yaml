@@ -1,0 +1,337 @@
+# Lab v3 — pedagogical animation bible (locked on user Gemini pack)
+# Logic: desk sandwich 9:16 — z1 lab back + board | z2 hero | z3 fg desk
+# Never redesign outfit / hair / goggles / lab layout.
+
+version: lab-v3-locked-bg
+aspect_primary: "9:16"
+aspect_secondary: "16:9"
+style: hd-pixel-voxel-engineer
+character_id: ingeniere-01
+env_id: lab-desk-sandwich-v3
+
+# HARD RULE: never regenerate the room. One plate → only heroine moves/poses.
+composition_rule: locked_background_only_hero_moves
+locked_background: brand/world/environments/lab/v3/locked/bg-lab-blank-board-LOCKED.png
+locked_background_with_formulas: brand/world/environments/lab/v3/locked/bg-lab-empty-LOCKED.png
+remastered_canon: brand/character/refs/lab-v3/remastered/canon/
+remaster_script: tools/gemini/remaster_locked_bg.py
+proto_series: brand/character/refs/lab-v3/proto-10-md/
+
+composition_lock:
+  layers:
+    - id: z1_back
+      role: LOCKED lab plate (identical pixels on every plan)
+      path: brand/world/environments/lab/v3/locked/bg-lab-blank-board-LOCKED.png
+    - id: z2_hero
+      role: full-body heroine midground, feet above desk lip — ONLY layer that changes
+    - id: z3_fg_desk
+      role: baked into locked plate
+  zones:
+    left: near shelves / poster
+    center: in front of chalkboard (default teach)
+    right: near window / CRT (CTA, think, celebrate)
+  # Proto / teach default = blank; formulas plate kept as alt state only
+  board_default: blank
+  board_states: [blank, diagrams_formulas, highlight_formula, highlight_motor]
+
+# --- Scenes already locked (user manual gen) ---
+scenes_locked:
+  - id: present-point-board
+    path: scenes/9x16/scene-present-point-board.jpg
+    plan_id: WS_lab
+    beat: [teach, theory]
+    emotion: confident
+    motion: point_board
+    zone: center
+    board: diagrams_formulas
+    anim_priority: P0
+
+  - id: welcome-open-palms
+    path: scenes/9x16/scene-welcome-open-palms.jpg
+    plan_id: WS_lab
+    beat: [hook, accueil]
+    emotion: friendly
+    motion: open_palms
+    zone: center
+    anim_priority: P0
+
+  - id: present-right-zone
+    path: scenes/9x16/scene-present-right-zone.jpg
+    plan_id: WS_lab
+    beat: [teach]
+    emotion: confident
+    motion: gesture_right
+    zone: right
+    anim_priority: P1
+
+  - id: point-up-key-idea
+    path: scenes/9x16/scene-point-up-key-idea.jpg
+    plan_id: MS_gesture
+    beat: [emphasis, key_takeaway]
+    emotion: enthusiastic
+    motion: point_up
+    zone: center
+    anim_priority: P0
+
+  - id: read-tablet-glow
+    path: scenes/9x16/scene-read-tablet-glow.jpg
+    plan_id: MS_hero
+    beat: [specs, check]
+    emotion: focused
+    motion: read_tablet
+    zone: center
+    anim_priority: P0
+
+  - id: solder-lean-bench
+    path: scenes/9x16/scene-solder-lean-bench.jpg
+    plan_id: MS_workbench
+    beat: [demo, pratique]
+    emotion: focused
+    motion: solder
+    zone: center
+    anim_priority: P0
+
+  - id: thumbs-up-cta
+    path: scenes/9x16/scene-thumbs-up-cta.jpg
+    plan_id: MS_hero
+    beat: [cta, synthese]
+    emotion: proud
+    motion: thumbs_up
+    zone: center-right
+    anim_priority: P0
+
+  - id: wrench-tablet-hero
+    path: scenes/9x16/scene-wrench-tablet-hero.jpg
+    plan_id: MS_hero
+    beat: [intro, brand]
+    emotion: confident
+    motion: hold_wrench_tablet
+    zone: center-right
+    anim_priority: P1
+
+  - id: walk-left-look-cam
+    path: scenes/9x16/scene-walk-left-look-cam.jpg
+    plan_id: WS_lab
+    beat: [transition]
+    emotion: welcoming
+    motion: walk
+    zone: center
+    anim_priority: P1
+
+  - id: walk-to-board-back
+    path: scenes/9x16/scene-walk-to-board-back.jpg
+    plan_id: WS_lab
+    beat: [transition, lecon]
+    emotion: neutral
+    motion: walk_to_board
+    zone: center
+    anim_priority: P1
+
+  - id: walk-to-board-alt
+    path: scenes/9x16/scene-walk-to-board-alt.jpg
+    plan_id: WS_lab
+    beat: [transition]
+    emotion: neutral
+    motion: walk_to_board
+    zone: center
+    anim_priority: P2
+
+  - id: back-point-board
+    path: scenes/9x16/scene-back-point-board.jpg
+    plan_id: WS_diagram
+    beat: [theorie]
+    emotion: teaching
+    motion: point_board_back
+    zone: center
+    anim_priority: P1
+
+  - id: lookback-point-board
+    path: scenes/9x16/scene-lookback-point-board.jpg
+    plan_id: WS_diagram
+    beat: [theorie, explain]
+    emotion: playful
+    motion: lookback_point
+    zone: center
+    anim_priority: P0
+
+  - id: think-chin-right
+    path: scenes/9x16/scene-think-chin-right.jpg
+    plan_id: MS_hero
+    beat: [contexte, puzzle]
+    emotion: think
+    motion: chin_think
+    zone: right
+    anim_priority: P0
+
+  - id: adjust-goggles-hip
+    path: scenes/9x16/scene-adjust-goggles-hip.jpg
+    plan_id: MS_hero
+    beat: [erreur, stress]
+    emotion: frustrated
+    motion: adjust_goggles
+    zone: right
+    anim_priority: P0
+
+  - id: celebrate-fists
+    path: scenes/9x16/scene-celebrate-fists.jpg
+    plan_id: MS_hero
+    beat: [eureka, win]
+    emotion: joy
+    motion: fist_pump
+    zone: right
+    anim_priority: P0
+
+  - id: confused-scratch-temple
+    path: scenes/9x16/scene-confused-scratch-temple.jpg
+    plan_id: MS_hero
+    beat: [hook_fail, erreur]
+    emotion: confused
+    motion: scratch_temple
+    zone: right
+    anim_priority: P0
+
+  - id: present-center-gesture-board
+    path: scenes/9x16/scene-present-center-gesture-board.jpg
+    plan_id: WS_lab
+    beat: [teach]
+    emotion: confident
+    motion: gesture_board
+    zone: center
+    anim_priority: P1
+
+storyboard_5beat:
+  path: storyboard/storyboard-accueil-theorie-lecon-pratique-synthese.jpg
+  panels:
+    - id: accueil
+      path: storyboard/panels/01-accueil.jpg
+      maps_to: welcome-open-palms
+    - id: theorie
+      path: storyboard/panels/02-theorie.jpg
+      maps_to: back-point-board
+    - id: lecon
+      path: storyboard/panels/03-lecon.jpg
+      maps_to: write_board  # GENERATE
+    - id: pratique
+      path: storyboard/panels/04-pratique.jpg
+      maps_to: solder-lean-bench
+    - id: synthese
+      path: storyboard/panels/05-synthese.jpg
+      maps_to: thumbs-up-cta
+
+# --- Missing beats to generate (Banana 3) when quota OK ---
+generate_queue:
+  layers:
+    - id: env-lab-empty-9x16
+      kind: environment
+      background: opaque
+      aspect_ratio: "9:16"
+      prompt: >
+        SAME locked lab room as refs, NO character, empty midground floor
+        ready for sprite compositing, chalkboard with V=IR P=UI motor diagram,
+        FG workbench intact, CRT desk right, shelves left, window light right.
+      refs: [scenes/9x16/scene-present-point-board.jpg]
+      priority: P0
+
+    - id: env-lab-board-blank-9x16
+      kind: environment
+      background: opaque
+      aspect_ratio: "9:16"
+      prompt: SAME lab, NO character, chalkboard completely blank/clean green.
+      refs: [scenes/9x16/scene-present-point-board.jpg]
+      priority: P0
+
+    - id: fg-desk-only-rgba
+      kind: prop_layer
+      background: transparent
+      aspect_ratio: "9:16"
+      prompt: >
+        Only the foreground wooden workbench strip with tools (scope, multimeter,
+        blueprints, soldering station), cutout on transparent, no character, no room.
+      priority: P0
+
+  hero_rgba_missing:
+    - id: hero-idle-breath
+      emotion: neutral
+      motion: idle
+      plan_id: MS_hero
+    - id: hero-talk-01
+      emotion: speaking
+      motion: talk_gesture_a
+      plan_id: MS_gesture
+    - id: hero-talk-02
+      emotion: speaking
+      motion: talk_gesture_b
+      plan_id: MS_gesture
+    - id: hero-write-chalk
+      emotion: focused
+      motion: write_board
+      plan_id: WS_diagram
+    - id: hero-shrug
+      emotion: unsure
+      motion: shrug
+      plan_id: MS_hero
+    - id: hero-facepalm
+      emotion: fail
+      motion: facepalm
+      plan_id: CU_face
+    - id: hero-eureka-point
+      emotion: eureka
+      motion: point_up_wide_eyes
+      plan_id: MS_gesture
+    - id: hero-wink-cta
+      emotion: playful
+      motion: wink
+      plan_id: CU_wink_endcard
+    - id: hero-show-prop-battery
+      emotion: teach
+      motion: hold_prop
+      plan_id: MS_gesture
+      prop: battery_pack
+    - id: hero-show-prop-motor
+      emotion: teach
+      motion: hold_prop
+      plan_id: MS_gesture
+      prop: hub_motor
+    - id: hero-lean-scope
+      emotion: focused
+      motion: look_oscilloscope
+      plan_id: MS_workbench
+    - id: hero-type-crt
+      emotion: focused
+      motion: type_keyboard
+      plan_id: MS_workbench
+    - id: hero-wave-hello
+      emotion: friendly
+      motion: wave
+      plan_id: MS_hero
+    - id: hero-cross-arms
+      emotion: skeptical
+      motion: cross_arms
+      plan_id: MS_hero
+    - id: hero-clap
+      emotion: proud
+      motion: clap
+      plan_id: MS_hero
+    - id: hero-walk-cycle-sheet
+      emotion: neutral
+      motion: walk_6f
+      plan_id: WS_lab
+      note: 6-frame sheet transparent
+
+  emotion_cu_sheet:
+    - surprise
+    - angry_fail
+    - confused
+    - think
+    - eureka
+    - smile
+    - wink
+    - serious
+    - exhausted
+    - determined
+
+  camera_coverage_gaps:
+    - CU_face
+    - CU_hands_tool
+    - SPLIT_ab
+    - PROP_insert (battery, motor, multimeter, connector)

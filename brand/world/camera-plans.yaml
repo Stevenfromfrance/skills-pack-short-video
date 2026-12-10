@@ -1,0 +1,64 @@
+# Plans canoniques — ne pas inventer de cadrages hors liste
+fps_ref: 30
+aspect: "9:16"
+plans:
+  - id: CU_face
+    uses_character: true
+    framing: close-up face + shoulders
+    headroom_pct: 8
+    purpose: [hook, reaction, emphasis]
+    notes: hair tie visible; no extreme low angle
+
+  - id: CU_hands_tool
+    uses_character: true
+    framing: hands + tool + part on bench
+    purpose: [demo, step]
+    notes: face optional cropped
+
+  - id: MS_gesture
+    uses_character: true
+    framing: mid-shot waist-up, pointing / explaining
+    purpose: [teach, contrast]
+    notes: default teaching shot
+
+  - id: MS_hero
+    uses_character: true
+    framing: mid-shot hero pose, readable silhouette
+    purpose: [recap, intro]
+    notes: logo-safe margins
+
+  - id: MS_workbench
+    uses_character: true
+    framing: character behind / at workbench, tools visible
+    purpose: [demo, process]
+    notes: bench on lower third
+
+  - id: WS_lab
+    uses_character: true
+    framing: wide lab/garage, character small but readable
+    purpose: [establishing, context]
+    notes: keep pixel scale consistent
+
+  - id: WS_diagram
+    uses_character: true
+    framing: character beside big pixel diagram / CRT schematic
+    purpose: [concept, explanation]
+    notes: diagram must carry the lesson
+
+  - id: SPLIT_ab
+    uses_character: true
+    framing: same camera, left FAIL / right OK
+    purpose: [before-after]
+    notes: identical framing both sides
+
+  - id: PROP_insert
+    uses_character: false
+    framing: object / PCB / tool only
+    purpose: [detail]
+    notes: still 8-bit palette
+
+  - id: CU_wink_endcard
+    uses_character: true
+    framing: endcard mid-close + CTA space
+    purpose: [cta]
+    notes: leave lower third for captions/CTA

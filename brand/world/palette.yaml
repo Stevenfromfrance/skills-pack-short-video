@@ -1,0 +1,27 @@
+# Palette limitée 8-bit — ne pas inventer de couleurs hors liste
+name: engineer-8bit-v1
+max_colors_scene: 16
+swatches:
+  bg_deep: "#1A1C2A"
+  bg_wall: "#2E3448"
+  metal_dark: "#3D4454"
+  metal_light: "#8B93A7"
+  wood_bench: "#6B4A2E"
+  wood_light: "#A67C52"
+  oil_black: "#141414"
+  grease_brown: "#4A3728"
+  accent_rust: "#C45C26"
+  accent_teal: "#2A9D8F"
+  warning: "#E9C46A"
+  crt_green: "#3DFF9A"
+  skin_shadow: "#5C3A2E"
+  skin_mid: "#8D5A43"
+  skin_light: "#C48B6A"
+  hair_dark: "#1F1210"
+  white_pixel: "#F4F1EA"
+  text_safe: "#F4F1EA"
+rules:
+  - Prefer stepped shading (no smooth gradients)
+  - Skin uses skin_* only
+  - Accent_rust OR accent_teal per shot — not both competing
+  - CRT glow = crt_green sparse, not full-frame neon

@@ -1,0 +1,39 @@
+props:
+  - id: motor-controller-ecu
+    path: brand/world/props/power/prop-motor-controller-ecu.png
+    tags: [power, teach, terminals]
+  - id: hub-motor
+    path: brand/world/props/motors/prop-hub-motor.png
+    tags: [motors, BLDC, phases]
+  - id: bldc-motor-orange
+    path: brand/world/props/motors/prop-bldc-motor-orange-cables.png
+    tags: [motors, cables]
+  - id: swingarm-drive-red
+    path: brand/world/props/chassis/prop-swingarm-drive-unit-red.png
+    tags: [chassis, drivetrain]
+  - id: swingarm-balok
+    path: brand/world/props/chassis/prop-swingarm-balok.png
+    tags: [chassis, suspension]
+  - id: cables-red-black
+    path: brand/world/props/connectors/prop-cables-red-black-lugs.png
+    tags: [connectors, battery, polarity]
+  - id: anderson-red-kit
+    path: brand/world/props/connectors/prop-anderson-red-kit.png
+    tags: [connectors, crimp]
+  - id: pc-cooling-pack
+    path: brand/world/props/cooling/prop-pc-cooling-pack.png
+    tags: [cooling, pc]
+  - id: escooter-purple
+    path: brand/world/vehicles/vehicle-escooter-purple.png
+    tags: [vehicle, EV]
+  - id: wrench
+    tags: [mechanic, character-held]
+  - id: handheld-scanner
+    tags: [character-held, teach]
+  - id: tablet
+    tags: [character-held, teach]
+rules:
+  - Prefer inventory props with black bg for Remotion layering
+  - One hero prop per beat
+  - Match pedagogical topic to prop tags
+  - Character sheets already include wrench/scanner — don't double unless insert

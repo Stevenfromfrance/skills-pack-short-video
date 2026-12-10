@@ -1,0 +1,28 @@
+fps: 30
+# Mapper chaque cue à un beat pédagogique. Max 1–2 meme/troll forts.
+cues:
+  - id: c-hook-fail
+    sfx: troll-record-scratch
+    start_frame: 12
+    gain_db: -4
+    reason: "hook — marque l'erreur"
+  - id: c-to-b1
+    sfx: whoosh-soft
+    start_frame: 90
+    gain_db: -8
+    reason: "transition vers enseignement"
+  - id: c-correct
+    sfx: ui-ding
+    start_frame: 300
+    gain_db: -6
+    reason: "bonne pratique validée"
+  - id: c-reveal
+    sfx: meme-vine-boom
+    start_frame: 420
+    gain_db: -5
+    reason: "punchline unique (1×)"
+  - id: c-cta
+    sfx: ui-pop
+    start_frame: 540
+    gain_db: -10
+    reason: "CTA soft"

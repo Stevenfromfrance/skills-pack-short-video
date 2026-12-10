@@ -1,0 +1,10 @@
+# Alias vidéo — alignés sur brand/world/palette.yaml
+bg: "#1A1C2A"
+fg: "#F4F1EA"
+accent: "#C45C26"
+accent_2: "#2A9D8F"
+scrim: "rgba(26,28,42,0.55)"
+success: "#2A9D8F"
+warning: "#E9C46A"
+crt: "#3DFF9A"
+palette_ref: brand/world/palette.yaml

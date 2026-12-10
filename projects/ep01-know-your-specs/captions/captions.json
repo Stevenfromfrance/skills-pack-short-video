@@ -1,0 +1,258 @@
+[
+  {
+    "startFrame": 3,
+    "endFrame": 140,
+    "text": "Before you tweak anything on your e-bike, there’s one thing to do first: know the specs of your parts.",
+    "emphasis": [
+      "specs"
+    ]
+  },
+  {
+    "startFrame": 139,
+    "endFrame": 238,
+    "text": "Battery, BMS, cables, hub motor, controller.",
+    "emphasis": [
+      "B.M.S",
+      "cables",
+      "controller"
+    ]
+  },
+  {
+    "startFrame": 238,
+    "endFrame": 265,
+    "text": "Why?"
+  },
+  {
+    "startFrame": 265,
+    "endFrame": 320,
+    "text": "Because every part has a limit.",
+    "emphasis": [
+      "limit"
+    ]
+  },
+  {
+    "startFrame": 320,
+    "endFrame": 398,
+    "text": "And if you ask for more than it can give… you break it.",
+    "emphasis": [
+      "break"
+    ]
+  },
+  {
+    "startFrame": 398,
+    "endFrame": 498,
+    "text": "Knowing your numbers means knowing how far you can push without frying your hardware."
+  },
+  {
+    "startFrame": 498,
+    "endFrame": 543,
+    "text": "We start with the battery."
+  },
+  {
+    "startFrame": 543,
+    "endFrame": 698,
+    "text": "Three numbers to remember: voltage — in volts — current — in amps — and capacity — in amp-hours.",
+    "emphasis": [
+      "Voltage",
+      "Amps",
+      "Amp-hours"
+    ]
+  },
+  {
+    "startFrame": 698,
+    "endFrame": 756,
+    "text": "Voltage is like electrical “pressure.”",
+    "emphasis": [
+      "Voltage"
+    ]
+  },
+  {
+    "startFrame": 756,
+    "endFrame": 862,
+    "text": "Often seventy-two volts nominal… and about eighty-four volts when it’s full."
+  },
+  {
+    "startFrame": 862,
+    "endFrame": 972,
+    "text": "Amps are the “force” it can deliver: continuous, and peak for a short burst.",
+    "emphasis": [
+      "Amps"
+    ]
+  },
+  {
+    "startFrame": 972,
+    "endFrame": 1088,
+    "text": "Amp-hours are the “tank”: how long it lasts — not how hard it can punch in one hit.",
+    "emphasis": [
+      "Amp-hours"
+    ]
+  },
+  {
+    "startFrame": 1088,
+    "endFrame": 1178,
+    "text": "Right after that: the BMS — your battery’s bodyguard.",
+    "emphasis": [
+      "B.M.S",
+      "bodyguard"
+    ]
+  },
+  {
+    "startFrame": 1178,
+    "endFrame": 1271,
+    "text": "It cuts power if you pull too hard, or if things get too hot."
+  },
+  {
+    "startFrame": 1271,
+    "endFrame": 1372,
+    "text": "Note its max discharge amps — for example one hundred fifty amps.",
+    "emphasis": [
+      "Amps"
+    ]
+  },
+  {
+    "startFrame": 1372,
+    "endFrame": 1408,
+    "text": "And honestly?"
+  },
+  {
+    "startFrame": 1408,
+    "endFrame": 1483,
+    "text": "That’s often the most important limit on the whole build.",
+    "emphasis": [
+      "limit"
+    ]
+  },
+  {
+    "startFrame": 1483,
+    "endFrame": 1546,
+    "text": "Bigger than the big number on your controller.",
+    "emphasis": [
+      "controller"
+    ]
+  },
+  {
+    "startFrame": 1546,
+    "endFrame": 1595,
+    "text": "And look at your cables too.",
+    "emphasis": [
+      "cables"
+    ]
+  },
+  {
+    "startFrame": 1595,
+    "endFrame": 1692,
+    "text": "Their thickness matters a lot — for example six AWG."
+  },
+  {
+    "startFrame": 1692,
+    "endFrame": 1871,
+    "text": "Same with Anderson connectors: there are several ratings — one hundred twenty amps, one hundred seventy-five, three hundred fifty…",
+    "emphasis": [
+      "Amps",
+      "Anderson"
+    ]
+  },
+  {
+    "startFrame": 1871,
+    "endFrame": 1981,
+    "text": "An Anderson that’s too small can melt before the BMS even has time to cut.",
+    "emphasis": [
+      "B.M.S",
+      "Anderson"
+    ]
+  },
+  {
+    "startFrame": 1981,
+    "endFrame": 2058,
+    "text": "Then the controller — the box that drives the motor.",
+    "emphasis": [
+      "controller",
+      "motor"
+    ]
+  },
+  {
+    "startFrame": 2058,
+    "endFrame": 2148,
+    "text": "Note its voltage class, for example seventy-two volts.",
+    "emphasis": [
+      "Voltage"
+    ]
+  },
+  {
+    "startFrame": 2148,
+    "endFrame": 2337,
+    "text": "And especially two currents: battery current — what it pulls from the pack — and phase current — what it sends to the motor through the three big wires.",
+    "emphasis": [
+      "phase",
+      "motor"
+    ]
+  },
+  {
+    "startFrame": 2337,
+    "endFrame": 2501,
+    "text": "Example: a Far Driver four-fifty — about two hundred amps on the battery side, four hundred fifty on the phases.",
+    "emphasis": [
+      "Amps",
+      "phase"
+    ]
+  },
+  {
+    "startFrame": 2501,
+    "endFrame": 2585,
+    "text": "That’s the box’s ceiling… not what you set on day one."
+  },
+  {
+    "startFrame": 2585,
+    "endFrame": 2692,
+    "text": "Your BMS, your cables, and your motor often fail before it does.",
+    "emphasis": [
+      "B.M.S",
+      "cables",
+      "motor"
+    ]
+  },
+  {
+    "startFrame": 2692,
+    "endFrame": 2743,
+    "text": "And the wheel — your motor.",
+    "emphasis": [
+      "motor"
+    ]
+  },
+  {
+    "startFrame": 2743,
+    "endFrame": 3020,
+    "text": "Note the manufacturer power rating, the intended voltage, the intended RPM — revolutions per minute — the max temperature, the temperature sensor type, and the number of pole pairs — often sixteen.",
+    "emphasis": [
+      "Voltage"
+    ]
+  },
+  {
+    "startFrame": 3020,
+    "endFrame": 3100,
+    "text": "Those numbers tell you what the motor can take without cooking.",
+    "emphasis": [
+      "motor"
+    ]
+  },
+  {
+    "startFrame": 3100,
+    "endFrame": 3218,
+    "text": "In the end, the weakest link always decides — often the BMS or the cables.",
+    "emphasis": [
+      "B.M.S",
+      "cables",
+      "weakest"
+    ]
+  },
+  {
+    "startFrame": 3218,
+    "endFrame": 3272,
+    "text": "Not the biggest marketing number."
+  },
+  {
+    "startFrame": 3272,
+    "endFrame": 3359,
+    "text": "Next time: we tune calmly… under your ceilings."
+  }
+]

@@ -1,0 +1,282 @@
+{
+  "sprites": [
+    {
+      "id": "expressions-hero",
+      "path": "brand/character/sprites/expressions/hero.png"
+    },
+    {
+      "id": "expressions-surprise-01",
+      "path": "brand/character/sprites/expressions/surprise-01.png"
+    },
+    {
+      "id": "expressions-surprise-02",
+      "path": "brand/character/sprites/expressions/surprise-02.png"
+    },
+    {
+      "id": "expressions-surprise-03",
+      "path": "brand/character/sprites/expressions/surprise-03.png"
+    },
+    {
+      "id": "expressions-fail-01",
+      "path": "brand/character/sprites/expressions/fail-01.png"
+    },
+    {
+      "id": "expressions-fail-02",
+      "path": "brand/character/sprites/expressions/fail-02.png"
+    },
+    {
+      "id": "expressions-fail-03",
+      "path": "brand/character/sprites/expressions/fail-03.png"
+    },
+    {
+      "id": "expressions-think-01",
+      "path": "brand/character/sprites/expressions/think-01.png"
+    },
+    {
+      "id": "expressions-think-02",
+      "path": "brand/character/sprites/expressions/think-02.png"
+    },
+    {
+      "id": "expressions-think-03",
+      "path": "brand/character/sprites/expressions/think-03.png"
+    },
+    {
+      "id": "expressions-eureka-01",
+      "path": "brand/character/sprites/expressions/eureka-01.png"
+    },
+    {
+      "id": "expressions-eureka-02",
+      "path": "brand/character/sprites/expressions/eureka-02.png"
+    },
+    {
+      "id": "expressions-eureka-03",
+      "path": "brand/character/sprites/expressions/eureka-03.png"
+    },
+    {
+      "id": "presenter-hero",
+      "path": "brand/character/sprites/presenter/hero.png"
+    },
+    {
+      "id": "presenter-present-01",
+      "path": "brand/character/sprites/presenter/present-01.png"
+    },
+    {
+      "id": "presenter-present-02",
+      "path": "brand/character/sprites/presenter/present-02.png"
+    },
+    {
+      "id": "presenter-present-03",
+      "path": "brand/character/sprites/presenter/present-03.png"
+    },
+    {
+      "id": "presenter-present-04",
+      "path": "brand/character/sprites/presenter/present-04.png"
+    },
+    {
+      "id": "presenter-present-05",
+      "path": "brand/character/sprites/presenter/present-05.png"
+    },
+    {
+      "id": "presenter-present-06",
+      "path": "brand/character/sprites/presenter/present-06.png"
+    },
+    {
+      "id": "presenter-talk-01",
+      "path": "brand/character/sprites/presenter/talk-01.png"
+    },
+    {
+      "id": "presenter-talk-02",
+      "path": "brand/character/sprites/presenter/talk-02.png"
+    },
+    {
+      "id": "presenter-talk-03",
+      "path": "brand/character/sprites/presenter/talk-03.png"
+    },
+    {
+      "id": "presenter-talk-04",
+      "path": "brand/character/sprites/presenter/talk-04.png"
+    },
+    {
+      "id": "presenter-talk-05",
+      "path": "brand/character/sprites/presenter/talk-05.png"
+    },
+    {
+      "id": "presenter-talk-06",
+      "path": "brand/character/sprites/presenter/talk-06.png"
+    },
+    {
+      "id": "mechanic-hero",
+      "path": "brand/character/sprites/mechanic/hero.png"
+    },
+    {
+      "id": "mechanic-walk-01",
+      "path": "brand/character/sprites/mechanic/walk-01.png"
+    },
+    {
+      "id": "mechanic-walk-02",
+      "path": "brand/character/sprites/mechanic/walk-02.png"
+    },
+    {
+      "id": "mechanic-walk-03",
+      "path": "brand/character/sprites/mechanic/walk-03.png"
+    },
+    {
+      "id": "mechanic-walk-04",
+      "path": "brand/character/sprites/mechanic/walk-04.png"
+    },
+    {
+      "id": "mechanic-walk-05",
+      "path": "brand/character/sprites/mechanic/walk-05.png"
+    },
+    {
+      "id": "mechanic-walk-06",
+      "path": "brand/character/sprites/mechanic/walk-06.png"
+    },
+    {
+      "id": "mechanic-repair-01",
+      "path": "brand/character/sprites/mechanic/repair-01.png"
+    },
+    {
+      "id": "mechanic-repair-02",
+      "path": "brand/character/sprites/mechanic/repair-02.png"
+    },
+    {
+      "id": "mechanic-repair-03",
+      "path": "brand/character/sprites/mechanic/repair-03.png"
+    },
+    {
+      "id": "mechanic-repair-04",
+      "path": "brand/character/sprites/mechanic/repair-04.png"
+    },
+    {
+      "id": "mechanic-idle-01",
+      "path": "brand/character/sprites/mechanic/idle-01.png"
+    },
+    {
+      "id": "mechanic-idle-02",
+      "path": "brand/character/sprites/mechanic/idle-02.png"
+    },
+    {
+      "id": "dance-hero",
+      "path": "brand/character/sprites/dance/hero.png"
+    },
+    {
+      "id": "dance-viral-01",
+      "path": "brand/character/sprites/dance/viral-01.png"
+    },
+    {
+      "id": "dance-viral-02",
+      "path": "brand/character/sprites/dance/viral-02.png"
+    },
+    {
+      "id": "dance-viral-03",
+      "path": "brand/character/sprites/dance/viral-03.png"
+    },
+    {
+      "id": "dance-viral-04",
+      "path": "brand/character/sprites/dance/viral-04.png"
+    },
+    {
+      "id": "dance-viral-05",
+      "path": "brand/character/sprites/dance/viral-05.png"
+    },
+    {
+      "id": "dance-viral-06",
+      "path": "brand/character/sprites/dance/viral-06.png"
+    },
+    {
+      "id": "dance-groove-01",
+      "path": "brand/character/sprites/dance/groove-01.png"
+    },
+    {
+      "id": "dance-groove-02",
+      "path": "brand/character/sprites/dance/groove-02.png"
+    },
+    {
+      "id": "dance-groove-03",
+      "path": "brand/character/sprites/dance/groove-03.png"
+    },
+    {
+      "id": "dance-groove-04",
+      "path": "brand/character/sprites/dance/groove-04.png"
+    },
+    {
+      "id": "dance-groove-05",
+      "path": "brand/character/sprites/dance/groove-05.png"
+    },
+    {
+      "id": "dance-groove-06",
+      "path": "brand/character/sprites/dance/groove-06.png"
+    }
+  ],
+  "packs": {
+    "expressions": {
+      "hero": "brand/character/sprites/expressions/hero.png",
+      "frames": [
+        "surprise-01",
+        "surprise-02",
+        "surprise-03",
+        "fail-01",
+        "fail-02",
+        "fail-03",
+        "think-01",
+        "think-02",
+        "think-03",
+        "eureka-01",
+        "eureka-02",
+        "eureka-03"
+      ]
+    },
+    "presenter": {
+      "hero": "brand/character/sprites/presenter/hero.png",
+      "frames": [
+        "present-01",
+        "present-02",
+        "present-03",
+        "present-04",
+        "present-05",
+        "present-06",
+        "talk-01",
+        "talk-02",
+        "talk-03",
+        "talk-04",
+        "talk-05",
+        "talk-06"
+      ]
+    },
+    "mechanic": {
+      "hero": "brand/character/sprites/mechanic/hero.png",
+      "frames": [
+        "walk-01",
+        "walk-02",
+        "walk-03",
+        "walk-04",
+        "walk-05",
+        "walk-06",
+        "repair-01",
+        "repair-02",
+        "repair-03",
+        "repair-04",
+        "idle-01",
+        "idle-02"
+      ]
+    },
+    "dance": {
+      "hero": "brand/character/sprites/dance/hero.png",
+      "frames": [
+        "viral-01",
+        "viral-02",
+        "viral-03",
+        "viral-04",
+        "viral-05",
+        "viral-06",
+        "groove-01",
+        "groove-02",
+        "groove-03",
+        "groove-04",
+        "groove-05",
+        "groove-06"
+      ]
+    }
+  }
+}

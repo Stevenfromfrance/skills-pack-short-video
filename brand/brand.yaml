@@ -1,0 +1,29 @@
+series_name: ""
+tagline: ""
+voice: pedagogique-direct
+language: fr
+address: tu
+logo_path: brand/logo/mark.svg
+default_platforms:
+  - tiktok
+  - youtube_shorts
+  - reels
+visual_direction: >
+  HD pixel / voxel ingénieur. Lab EV + héroïne lockée.
+  Composer depuis brand/library (env + sheets + props).
+art_system:
+  world: brand/world/
+  character: brand/character/
+  library: brand/library/inventory.yaml
+  skills:
+    - pixel-engineer-world
+    - character-bible
+    - sprite-compositor
+avoid:
+  - photorealism
+  - purple-on-white gradients
+  - Inter/Roboto/Arial
+  - glow spam
+  - emoji clutter
+  - wall of text
+  - redesigning the main character
